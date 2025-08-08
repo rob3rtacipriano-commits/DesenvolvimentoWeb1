@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agência Lotm - Cadastro</title>
+    <link rel="stylesheet" href="cadastro.css" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f8fa;
+            display: flex;
+            flex-direction: column; /* Stack elements vertically */
+            height: 100vh;
+        }
+
+        .navbar {
+            display: flex;
+            height: 100px;
+            background: rgb(240, 211, 177);
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        .logo {
+            flex: 20%;
+            margin-left: 10%;
+            text-align: left;
+        }
+
+        .logo h1 {
+            font-family: 'Times New Roman', cursive;
+            color: #6e3d0f;
+            font-size: 34px;
+        }
+
+        .menu {
+            flex: 70%;
+            text-align: right;
+            padding: 20px;
+        }
+
+        .menu a {
+            color: #854834;
+            text-decoration: none;
+            font-size: 20px;
+            padding: 20px 16px;
+        }
+
+        .menu a:hover {
+            color: #ffffff;
+            border-top: 4px solid #442111;
+        }
+
+        #botao {
+            background: #a1530f;
+            padding: 10px 25px;
+            color: rgb(0, 0, 0);
+            border-radius: 5px;
+            margin-right: 10%;
+            margin-left: 5%;
+        }
+
+        #botao:hover {
+            border: none;
+            background: #fff59e;
+        }
+
+        .container {
+            background: rgb(253, 244, 233);
+            padding: 2rem 3rem;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+            flex: 1; /* Allow the container to grow and take available space */
+            margin-top: 100px; /* Add margin to push it below the navbar */
+            align-content: center;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #4d3424;
+        }
+
+        .form-cadastro label {
+            display: block;
+            margin-bottom: 0.3rem;
+            margin-top: 1rem;
+            font-weight: 600;
+            color: #4d3424;
+        }
+
+        .form-cadastro input,
+        .form-cadastro select,
+        .form-cadastro textarea {
+            width: 100%;
+            padding: 0.6rem 0.8rem;
+            border: 1.5px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-cadastro input:focus,
+        .form-cadastro select:focus,
+        .form-cadastro textarea:focus {
+            border-color: #000000;
+            outline: none;
+        }
+
+        .form-cadastro button {
+            margin-top: 1.8rem;
+            width: 100%;
+            background-color: #a1530f;
+            color: rgb(0, 0, 0);
+            border: none;
+            padding: 0.8rem;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .form-cadastro button:hover {
+            background-color: #000000;
+        }
+
+        footer {
+            height: 100px; /* Set a fixed height for the footer */
+            background-image: linear-gradient(180deg, #ac5b10, #492106, black);
+            text-align: center;
+            border-top: 5px solid #fde142;
+        }
+
+        .logo-rodape {
+            padding: 20px; /* Adjust padding for better spacing */
+        }
+
+        .agencia {
+            font-family: 'lobster', cursive;
+            color: white;
+            font-size: 34px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Agência Lotm</h1>
+        </div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="sobrenos.html">Sobre Nós</a>
+            <a href="cadastro.html">Cadastre-se</a>
+            <a id="botao" href="#">Fale Conosco</a>
+        </div>
+    </nav>
+    <div class="container">
+        <h2>Cadastro</h2>
+        <form action="#" method="POST" class="form-cadastro">
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu email" required />
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required />
+
+            <label for="tipo-animal">Tipo de animal que deseja adotar:</label>
+            <select id="tipo-animal" name="tipo-animal" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="cao">Cão</option>
+                <option value="gato">Gato</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <label for="mensagem">Mensagem (opcional):</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre você"></textarea>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="logo-rodape">
+            <h1 class="agencia">Agência Lotm</h1>
+            <p style="color:white">Um site feito com HTML e CSS Puro</p>
+        </div>
+        <b style="color:white;">© Todos os direitos reservados.</b>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Lotm - Sobre Nós</title>
+
+    <!-- //Tag nav, usada para menus -->
+    <nav class="navbar">
+        <!-- Divs são elementos HTML que dividem uma página da web em blocos, 
+        permitindo organizar e estilizar conteúdos.  -->
+        <div class="logo">
+            <h1>Agência Lotm</h1>
+        </div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="sobrenos.html">Sobre Nós</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a id="botao" href="#">Fale Conosco</a>
+        </div>
+    </nav>
+    <style>
+        /* Reset de estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }    
+
+        /* Definindo o estilo de fundo e fontes */
+        body {
+            font-family: 'Optima', sans-serif;
+            background-color: rgb(255, 255, 255);
+            color: #000000;
+            line-height: 1.6;
+        }
+
+        .navbar {
+    /* Display do tipo flex e propriedade flex-flow são propriedades usadas para definir
+    a posição dos elementos na página, semelhante ao position */
+    display: flex;
+    /* row wrap = quebra de linha */
+    flex-flow: row wrap;
+    height: 100px;
+    background: rgb(240, 211, 177);
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+}
+
+.logo {
+    flex: 20%;
+    margin-left: 10%;
+    /* border:1px solid red;  */
+    text-align: left;
+}
+
+.logo h1 {
+    font-family: 'Times New Roman', cursive;
+    color: #6e3d0f;
+    font-size: 34px;
+}
+
+.menu {
+    /* Propriedade flex, semelhante ao width */
+    flex: 70%;
+    /* border:1px solid green;*/
+    text-align: right;
+    padding: 20px;
+}
+
+.menu a {
+    color: #854834;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 20px 16px;
+}
+
+.menu a:hover {
+    color: #ffffff;
+    border-top: 4px solid #442111;
+}
+
+#botao {
+    background: #a1530f;
+    padding: 10px 25px;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    margin-right: 10%;
+    margin-left: 5%;
+}
+
+#botao:hover {
+    border: none;
+    background:  #fff59e;;;;
+}
+
+        /* Estilo do cabeçalho */
+        header {
+            text-align: center;
+            background-color: rgb(253, 244, 233);
+            color:  #000000;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+
+        /* Estilo das seções */
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: rgb(253, 244, 233);
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #6e3d0f;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        section p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        section strong {
+            font-weight: bold;
+        }
+
+        /* Estilo das listas */
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+
+        ul li {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        /* Estilo das listas com marcadores */
+        ul li:before {
+            content: "• ";
+            color: #6e3d0f;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Estilo para links e botões */
+        a {
+            text-decoration: none;
+            color: #6e3d0f;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            section h2 {
+                font-size: 1.5em;
+            }
+        }
+        footer {
+    margin-top: 100px;
+    height: 400px;
+    background-image: linear-gradient(180deg, #ac5b10, #492106,black);
+    text-align: center;
+    border-top: 5px solid  #fde142;
+}
+
+.logo-rodape{
+    padding: 100px;
+}
+
+.agencia{
+    font-family: 'lobster', cursive;
+    color: white;
+    font-size: 34px;
+}
+
+.whats{
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agência Lotm – Adoção Responsável de Pets</h1>
+    </header>
+
+    <section>
+        <h2>Quem Somos</h2>
+        <p>A <strong>Agência Lotm</strong> é uma organização dedicada à <strong>adoção responsável</strong> de animais domésticos, com foco no resgate, reabilitação e encaminhamento de cães e gatos para novos lares.</p>
+        <p>Nossa equipe é formada por voluntários, cuidadores e profissionais veterinários, todos comprometidos com o bem-estar dos animais.</p>
+    </section>
+
+    <section>
+        <h2>Nossa Missão</h2>
+        <p>Promover a adoção responsável e garantir que animais resgatados encontrem um lar adequado, oferecendo suporte durante todo o processo de adaptação.</p>
+    </section>
+
+    <section>
+        <h2>O Que Fazemos</h2>
+        <ul>
+            <li><strong>Resgate de Animais:</strong> Atuamos em situações de abandono, maus-tratos ou risco, acolhendo animais em nosso abrigo.</li>
+            <li><strong>Cuidados Veterinários:</strong> Todos os pets recebem atendimento médico, vacinas, vermifugação e castração (quando possível).</li>
+            <li><strong>Feiras de Adoção:</strong> Organizamos eventos presenciais e online para aproximar pets e adotantes.</li>
+            <li><strong>Acompanhamento Pós-Adoção:</strong> Oferecemos suporte às famílias adotantes para garantir uma adaptação adequada.</li>
+            <li><strong>Conscientização Social:</strong> Realizamos campanhas educativas sobre guarda responsável, maus-tratos e a importância da castração.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Nossos Pets</h2>
+        <ul>
+            <li>Vacinação em dia</li>
+            <li>Castrados (quando em idade adequada)</li>
+            <li>Acompanhamento veterinário completo</li>
+            <li>Socializados e preparados para novos lares</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Como Você Pode Contribuir</h2>
+        <ul>
+            <li><strong>Adote:</strong> Ofereça um lar a um animal que precisa de uma chance.</li>
+            <li><strong>Apadrinhe:</strong> Ajude a cuidar de um pet até que ele seja adotado.</li>
+            <li><strong>Faça uma Doação:</strong> Contribua com ração, medicamentos ou apoio financeiro.</li>
+            <li><strong>Seja Voluntário:</strong> Participe das atividades e ajude no processo de adoção.</li>
+        </ul>
+    </section>
+     <footer>
+        <div class="logo-rodape">
+            <h1 class="agencia">Agência Lotm</h1>
+            <p style="color:white">Um site feito com HTML e CSS Puro</p>
+        </div>
+        <b style="color:white;">© Todos os direitos reservados.</b>
+    </footer>
+    <a class="whats" target="_blank" href="#"><img style="width: 100px;" src="img/whats.png"></a>
+
+</body>
+</html>
